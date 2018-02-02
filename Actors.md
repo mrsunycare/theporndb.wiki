@@ -11,7 +11,6 @@ actors:
   'country'  :  '<string>',
   'ethnicity':  '<string>',
   'aliases'  : ['<string>'],
-  'birthday' : '<string>',
   'height'   : <number, cm>
 }
 ```
